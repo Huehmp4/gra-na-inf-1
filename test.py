@@ -79,7 +79,7 @@ while gracz[1] > 0:
                     if gracz[3] < 12:
                         print('sklepikarz wywala cie z sklepu wkurzony bo chciałeś kupić coś chociarz, że ni masz kasy')
                     else:
-                        gracz[3] -= 10
+                        gracz[3] -= 12
                         gracz[1] += 15
                         gracz[5] += 15
                         print('kupiłeś pierwszy lepszy na ulicy znaleziony miecz... czujesz, że był już używany')
